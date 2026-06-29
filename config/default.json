@@ -1,0 +1,15 @@
+{
+    "fields": [
+        "candidate_id",
+        "full_name",
+        "email",
+        "phone",
+        "title",
+        "current_company",
+        "skills",
+        "linkedin",
+        "github",
+        "portfolio"
+    ],
+    "rename": {}
+}

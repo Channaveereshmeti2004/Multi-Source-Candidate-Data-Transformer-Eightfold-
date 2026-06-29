@@ -1,0 +1,12 @@
+{
+    "fields": [
+        "full_name",
+        "email",
+        "phone",
+        "skills"
+    ],
+    "rename": {
+        "full_name": "candidate_name",
+        "phone": "mobile_number"
+    }
+}

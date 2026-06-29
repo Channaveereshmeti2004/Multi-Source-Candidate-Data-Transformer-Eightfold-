@@ -1,0 +1,47 @@
+{
+    "candidate_name": {
+        "value": "CHANNAVEERESHA METI",
+        "source": [
+            "Recruiter CSV",
+            "Resume"
+        ],
+        "confidence": 1.0
+    },
+    "email": {
+        "value": "metichannaveeresha@gmail.com",
+        "source": [
+            "Recruiter CSV",
+            "Resume"
+        ],
+        "confidence": 1.0
+    },
+    "mobile_number": {
+        "value": "+918310957949",
+        "source": [
+            "Recruiter CSV",
+            "Resume"
+        ],
+        "confidence": 1.0
+    },
+    "skills": {
+        "value": [
+            "Python",
+            "SQL",
+            "Java",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "PHP",
+            "MySQL",
+            "GitHub",
+            "VS Code",
+            "Jupyter Notebook",
+            "Machine Learning",
+            "Data Science"
+        ],
+        "source": [
+            "Resume"
+        ],
+        "confidence": 0.9
+    }
+}
